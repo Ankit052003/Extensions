@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div>
+        <h1>Quick Notes</h1>
+        <p class="subtitle">Capture ideas fast</p>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">Dark</button>
+        <button id="exportBtn" class="icon-btn" type="button">Export .txt</button>
+      </div>
+    </header>
+
+    <section class="composer">
+      <label class="sr-only" for="noteInput">New note</label>
+      <textarea id="noteInput" placeholder="Write your note in Markdown..."></textarea>
+      <div class="composer-actions">
+        <button id="saveBtn" type="button">Add Note</button>
+        <button id="cancelEditBtn" type="button" class="secondary hidden">Cancel Edit</button>
+      </div>
+      <div class="preview-wrap">
+        <p class="preview-label">Live Markdown Preview</p>
+        <div id="markdownPreview" class="markdown-body preview-box"></div>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <label class="sr-only" for="searchInput">Search notes</label>
+      <input id="searchInput" type="search" placeholder="Search notes...">
+    </section>
+
+    <section>
+      <ul id="notesList" class="notes-list"></ul>
+      <p id="emptyState" class="empty-state">No notes yet. Add your first note above.</p>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
