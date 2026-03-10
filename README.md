@@ -1,6 +1,7 @@
 # Quick Notes Extension
 
 A lightweight Chrome extension to quickly capture notes from the browser toolbar.
+![alt text](image.png)
 
 ## Features
 
